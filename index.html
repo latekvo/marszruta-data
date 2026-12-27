@@ -13,82 +13,150 @@ hr { margin: 3em 0 }
 </head>
 <body>
 <h1>Polityka prywatności aplikacji Marszruta</h1>
-<p>Obowiązuje od 25 grudnia 2026.</p>
+<p>Obowiązuje od 27 grudnia 2026.</p>
 <h2>1. Kto odpowiada za dane</h2>
 <p>Administratorem danych jest Ignacy Łątka, osoba prywatna, twórca aplikacji, w Google Play: Ignacy Łątka (latekvo). Kontakt we wszystkich sprawach dotyczących prywatności: <a href="mailto:latkaignacy@gmail.com">latkaignacy@gmail.com</a>.</p>
 <p>Aplikacja Marszruta (dev.latekvo.krk) jest niezależna i nie jest powiązana z ZTP w Krakowie, MPK w Krakowie ani Miastem Kraków.</p>
 <h2>2. W skrócie</h2>
 <ul>
 <li>Aplikacja nie ma kont, reklam ani narzędzi analitycznych.</li>
-<li>Twoja lokalizacja jest używana tylko w telefonie. Współrzędne nie są nikomu wysyłane.</li>
+<li>Współrzędne z GPS zostają w telefonie. Aplikacja nie wysyła ich nikomu.</li>
+<li>Czasy przejazdów i zgłoszenia błędów trafiają do mnie tylko wtedy, gdy sam o tym zdecydujesz. Bez nich aplikacja działa tak samo.</li>
 <li>Aplikacja pobiera mapę, rozkłady i dane o pojazdach z internetu, więc serwery, z których korzysta, widzą adres IP telefonu.</li>
-<li>Aplikacja niczego nie wysyła do mnie.</li>
 </ul>
 <h2>3. Co zostaje w telefonie</h2>
+<p>Żeby rozpoznawać przejazdy tramwajem i autobusem, telefon zapisuje trzy rzeczy, także gdy nie włączysz wysyłania czasów przejazdów:</p>
+<ul>
+<li><b>Pozycje z GPS</b> z czasem, dokładnością i prędkością, tylko przy otwartej aplikacji lub w trakcie nawigacji. Znikają, gdy pierwszy raz użyjesz aplikacji z dostępem do lokalizacji w kolejnym dniu. Nigdy nie są wysyłane.</li>
+<li><b>Miejsca, w których bywasz</b>: postoje nocne lub trwające co najmniej 3 godziny oraz początki i końce przejazdów, z dokładnością do ok. 100 m. Służą do tego, żeby nic z ich okolicy nie trafiło do czasów przejazdów. Po 30 dniach nie są już używane i znikają, gdy telefon zapisuje kolejne. Nigdy nie są wysyłane.</li>
+<li><b>Czasy przejazdów</b> między przystankami, wyliczone z tych pozycji. Czekają, aż je wyślesz (punkt 5), wyłączysz wysyłanie albo pojawią się pomiary z nowszego rozkładu.</li>
+</ul>
+<p>Poza tym w telefonie są:</p>
 <ul>
 <li><b>Tempo marszu i czas czekania na światłach</b>, wyliczone z Twoich spacerów, dla dokładniejszych czasów dojścia. Do usunięcia danych aplikacji.</li>
 <li><b>Trwająca nawigacja</b>, żeby wznowić ją po ponownym otwarciu. Do końca nawigacji.</li>
 <li><b>Ostatnie i ulubione miejsca</b>, żeby szybciej wybrać cel. Ostatnie: 8 miejsc. Ulubione: do usunięcia przez Ciebie.</li>
+<li><b>Zgłoszenia błędów</b>, których serwer jeszcze nie przyjął, razem ze zrzutem ekranu. Do przyjęcia.</li>
+<li><b>Klucz do podpisywania zgłoszeń</b> (punkt 6). Do usunięcia danych aplikacji.</li>
 <li><b>Pobrane fragmenty mapy</b>, żeby mapa wczytywała się szybciej, także bez internetu. Najstarsze znikają, gdy brakuje na nie miejsca.</li>
 <li><b>Pobrany rozkład jazdy</b>, żeby odjazdy i trasy były aktualne, także bez internetu. Do zastąpienia nowszym.</li>
 <li><b>Ustawienia</b>, także słupki wybrane na przystankach. Do usunięcia danych aplikacji.</li>
 </ul>
-<p>Historia Twoich pozycji nie jest zapisywana. Ostatnie i ulubione miejsca oraz ustawienia mogą znaleźć się w kopii zapasowej Androida na Twoim koncie Google, jeśli masz ją włączoną. Tempo marszu, nawigacja, fragmenty mapy i pobrany rozkład są z niej wyłączone. Wszystko z telefonu usuniesz, odinstalowując aplikację lub czyszcząc jej dane w ustawieniach Androida.</p>
+<p>Ostatnie i ulubione miejsca oraz ustawienia mogą znaleźć się w kopii zapasowej Androida na Twoim koncie Google, jeśli masz ją włączoną. Pozostałe z wymienionych danych są z niej wyłączone. Wszystko z telefonu usuniesz, odinstalowując aplikację lub czyszcząc jej dane w ustawieniach Androida.</p>
 <p>Dostęp do lokalizacji jest dobrowolny. Bez niego działa mapa, wyszukiwanie, odjazdy i planowanie tras od wskazanego miejsca. Aplikacja nie używa lokalizacji w tle poza nawigacją, którą sam uruchamiasz i o której informuje stałe powiadomienie.</p>
 <h2>4. Połączenia z internetem</h2>
 <ul>
 <li><b>OpenFreeMap</b> (Hyperknot Software Kft., Węgry), z siecią Cloudflare: fragmenty mapy. Widzi adres IP, oglądany obszar mapy, wersję aplikacji i Androida oraz typ procesora.</li>
 <li><b>ZTP w Krakowie</b>: pozycje i opóźnienia pojazdów. Widzi adres IP i czas zapytania.</li>
+<li><b>Serwer Marszruty</b>: prognozy odjazdów oraz to, co sam wyślesz (punkty 5 i 6). Prowadzę go na maszynie wynajętej od netcup GmbH (Niemcy). Widzi adres IP i czas zapytania. Adres trzyma tylko w pamięci, żeby ograniczać nadmiar zapytań; nie zapisuje go w logach. Na tej samej maszynie działa inny projekt, którego administratorzy mogą mieć do niej dostęp.</li>
 <li><b>GitHub</b> (GitHub, Inc., USA): nowe rozkłady jazdy. Widzi adres IP i czas zapytania.</li>
 </ul>
-<p>Podstawą prawną jest prawnie uzasadniony interes: bez tych połączeń mapa i dane na żywo nie działają, a rozkład staje się nieaktualny (art. 6 ust. 1 lit. f RODO). Nie dostaję od tych podmiotów danych o użytkownikach. OpenFreeMap podaje, że zwykłe logi nie zawierają adresów IP, a logi błędów mogą je zawierać przez 7 dni, w razie incydentu bezpieczeństwa do 30 dni (<a href="https://openfreemap.org/privacy/">polityka OpenFreeMap</a>).</p>
+<p>Podstawą prawną jest prawnie uzasadniony interes: bez tych połączeń mapa i dane na żywo nie działają, a rozkład staje się nieaktualny (art. 6 ust. 1 lit. f RODO). OpenFreeMap, ZTP i GitHub nie przekazują mi danych o tych połączeniach. OpenFreeMap podaje, że zwykłe logi nie zawierają adresów IP, a logi błędów mogą je zawierać przez 7 dni, w razie incydentu bezpieczeństwa do 30 dni (<a href="https://openfreemap.org/privacy/">polityka OpenFreeMap</a>).</p>
 <p>GitHub przetwarza dane także w USA. Podstawą przekazania jest decyzja Komisji Europejskiej (UE) 2023/1795 o odpowiednim stopniu ochrony danych (art. 45 RODO), bo GitHub ma aktywny certyfikat Ram ochrony danych UE-USA (<a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">oświadczenie GitHub o prywatności, po angielsku</a>).</p>
-<h2>5. Bezpieczeństwo</h2>
-<p>Połączenia z OpenFreeMap, ZTP i GitHub są szyfrowane (HTTPS). Dane w telefonie są w prywatnej pamięci aplikacji, niedostępnej dla innych aplikacji.</p>
-<h2>6. Twoje prawa</h2>
-<p>Masz prawo dostępu do danych, ich sprostowania, usunięcia, ograniczenia przetwarzania i przeniesienia oraz prawo sprzeciwu wobec przetwarzania opartego na prawnie uzasadnionym interesie. Napisz na latkaignacy@gmail.com; odpowiem w ciągu miesiąca. Możesz też złożyć skargę do Prezesa Urzędu Ochrony Danych Osobowych (<a href="https://uodo.gov.pl">uodo.gov.pl</a>).</p>
+<h2>5. Czasy przejazdów, jeśli je włączysz</h2>
+<p>Wysyłanie jest domyślnie wyłączone. Włączysz je w Ustawieniach albo w pytaniu, które aplikacja zadaje raz. Wtedy aplikacja wysyła na serwer Marszruty czasy jazdy między kolejnymi przystankami i czasy postojów na przystankach: najpierw te, które już czekają w telefonie, a potem z kolejnych przejazdów, zwykle kilka godzin po nich.</p>
+<ul>
+<li><b>Co jest wysyłane:</b> przystanek lub dwa kolejne przystanki, czas zaokrąglony do 5 sekund, rodzaj dnia (roboczy, sobota, niedziela lub święto), półgodzinny przedział, tramwaj czy autobus oraz wersja rozkładu. Dokładną listę pokazują Ustawienia, przycisk "Zobacz, co zostanie wysłane".</li>
+<li><b>Co nigdy nie jest wysyłane:</b> współrzędne, daty, dokładne godziny, identyfikator Twój lub telefonu, pierwszy i ostatni odcinek przejazdu oraz nic z odległości do 500 m od miejsc, w których bywasz (punkt 3).</li>
+<li><b>Po co:</b> dokładniejsze prognozy odjazdów dla wszystkich.</li>
+<li><b>Podstawa prawna:</b> Twoja zgoda (art. 6 ust. 1 lit. a RODO i art. 399 Prawa komunikacji elektronicznej).</li>
+<li><b>Wiek:</b> zgodę może wyrazić osoba, która ma co najmniej 16 lat.</li>
+<li><b>Wycofanie zgody:</b> w każdej chwili tym samym przełącznikiem w Ustawieniach. Od razu usuwa z telefonu to, co czeka na wysłanie. Telefon dalej rozpoznaje przejazdy, ale nic nie wysyła. Wcześniejsze wysyłanie pozostaje zgodne z prawem.</li>
+<li><b>Kto je dostaje:</b> ja, na serwerze opisanym w punkcie 4. Nikomu ich nie przekazuję.</li>
+<li><b>Jak długo:</b> na serwerze pomiary z kilku przesyłek czekają w pamięci najwyżej około doby, są mieszane i dopiero wtedy zapisywane, bez adresu IP, czasu otrzymania i informacji, od kogo pochodzą. Pomiary dla danej wersji rozkładu są usuwane 30 dni po dopisaniu do nich ostatnich.</li>
+</ul>
+<p>Zapisanych pomiarów nie da się powiązać z osobą, więc nie mogę na prośbę odszukać, pokazać ani usunąć Twoich (art. 11 RODO).</p>
+<h2>6. Zgłoszenia błędów, jeśli je wyślesz</h2>
+<p>Zgłoszenie otworzysz w Ustawieniach. Na Androidzie 14 i nowszym aplikacja zauważa też zrzut ekranu zrobiony, gdy jest otwarta, i proponuje zgłoszenie. Nic nie jest wysyłane ani zapisywane, dopóki nie naciśniesz "Wyślij".</p>
+<ul>
+<li><b>Co jest wysyłane:</b> Twój opis; obraz okna aplikacji, na którym może być widać Twoją pozycję, trasę i wyszukane miejsca; wersja aplikacji i rozkładu, producent i model telefonu, wersja Androida, rozmiar ekranu i czcionki, motyw i otwarta część aplikacji; ostatnie 200 wierszy logu aplikacji, w których liczby wyglądające na współrzędne są zakryte.</li>
+<li><b>Klucz:</b> przy pierwszym zgłoszeniu telefon tworzy klucz dla tej instalacji i podpisuje nim zgłoszenia. Serwer sprawdza certyfikat klucza, żeby przyjmować zgłoszenia tylko z tej aplikacji na prawdziwym telefonie, i zapisuje jego część publiczną, datę i wynik sprawdzenia. W treści zgłoszenia klucza nie ma.</li>
+<li><b>Po co:</b> naprawa błędów, a klucz i adres IP do ochrony przed nadużyciami.</li>
+<li><b>Podstawa prawna:</b> prawnie uzasadniony interes, czyli działająca aplikacja i serwer chroniony przed spamem (art. 6 ust. 1 lit. f RODO).</li>
+<li><b>Gdzie trafia:</b> przez serwer Marszruty do prywatnego repozytorium w GitHub (USA, podstawa przekazania w punkcie 4). Gdy w ciągu doby przyjdzie bardzo dużo zgłoszeń, czeka na serwerze na swoją kolej. Dostęp do repozytorium mam tylko ja. Błędy naprawiam z pomocą narzędzi AI, więc ich dostawcy mogą przetwarzać treść zgłoszenia, także poza Europejskim Obszarem Gospodarczym.</li>
+<li><b>Jak długo:</b> zgłoszenia nie są usuwane automatycznie. Trzymam je, dopóki przydają się do naprawiania błędów, albo do Twojej prośby o usunięcie. Klucz jest usuwany z serwera po 90 dniach, a zapis, że zgłoszenie przyjęto, po 30 dniach. Adres IP, z którego zarejestrowano klucz, serwer pamięta około doby.</li>
+<li><b>Usunięcie:</b> napisz na <a href="mailto:latkaignacy@gmail.com">latkaignacy@gmail.com</a> i podaj numer, który aplikacja pokazała po wysłaniu. Jeśli go nie masz, opisz zgłoszenie i podaj, kiedy zostało wysłane. Usunę zgłoszenie i poproszę GitHub o usunięcie obrazu.</li>
+</ul>
+<h2>7. Bezpieczeństwo</h2>
+<p>Połączenia z OpenFreeMap, ZTP, GitHub i serwerem Marszruty są szyfrowane (HTTPS). Dane w telefonie są w prywatnej pamięci aplikacji, niedostępnej dla innych aplikacji.</p>
+<h2>8. Twoje prawa</h2>
+<p>Masz prawo dostępu do danych, ich sprostowania, usunięcia, ograniczenia przetwarzania i przeniesienia, prawo wycofania zgody oraz prawo sprzeciwu wobec przetwarzania opartego na prawnie uzasadnionym interesie. Napisz na latkaignacy@gmail.com; odpowiem w ciągu miesiąca. Możesz też złożyć skargę do Prezesa Urzędu Ochrony Danych Osobowych (<a href="https://uodo.gov.pl">uodo.gov.pl</a>).</p>
 <p>Podanie danych jest dobrowolne. Nie podejmuję decyzji w sposób zautomatyzowany i nie tworzę profili. Nie sprzedaję danych.</p>
-<h2>7. Zmiany</h2>
+<h2>9. Zmiany</h2>
 <p>Nowa wersja pojawi się pod tym samym adresem, z nową datą. O istotnych zmianach poinformuje aplikacja lub opis jej nowej wersji.</p>
 <hr>
 <div lang="en">
 <h1>Privacy policy of the Marszruta app</h1>
-<p>Effective from 25 December 2026. If the two versions differ, the Polish one applies.</p>
+<p>Effective from 27 December 2026. If the two versions differ, the Polish one applies.</p>
 <h2>1. Who is responsible</h2>
 <p>The data controller is Ignacy Łątka, a private person and the app's author, on Google Play: Ignacy Łątka (latekvo). Contact for anything about privacy: <a href="mailto:latkaignacy@gmail.com">latkaignacy@gmail.com</a>.</p>
 <p>The Marszruta app (dev.latekvo.krk) is independent and is not affiliated with ZTP w Krakowie, MPK w Krakowie or the City of Kraków.</p>
 <h2>2. In short</h2>
 <ul>
 <li>The app has no accounts, ads or analytics tools.</li>
-<li>Your location is used only on the phone. Coordinates aren't sent to anyone.</li>
+<li>GPS coordinates stay on the phone. The app doesn't send them to anyone.</li>
+<li>Ride times and bug reports reach me only if you decide to send them. The app works the same without them.</li>
 <li>The app downloads the map, timetables and vehicle data from the internet, so the servers it uses see the phone's IP address.</li>
-<li>The app sends nothing to me.</li>
 </ul>
 <h2>3. What stays on the phone</h2>
+<p>To recognise tram and bus rides, the phone records three things, also if you don't turn on sending ride times:</p>
+<ul>
+<li><b>GPS positions</b> with their time, accuracy and speed, only while the app is open or navigating. They go when you first use the app with location access on a later day. They are never sent.</li>
+<li><b>Places you spend time at</b>: stays at night or of at least 3 hours, and where rides began and ended, to within about 100 m. They are there so that nothing from around them gets into the ride times. After 30 days they are no longer used, and they go when the phone records new ones. They are never sent.</li>
+<li><b>Ride times</b> between stops, worked out from those positions. They wait until you send them (section 5), turn sending off, or there are measurements from a newer timetable.</li>
+</ul>
+<p>The phone also holds:</p>
 <ul>
 <li><b>Walking pace and waiting time at traffic lights</b>, worked out from your walks, for more accurate walking times. Until the app's data is deleted.</li>
 <li><b>The current navigation</b>, to resume it after the app is reopened. Until navigation ends.</li>
 <li><b>Recent and favourite places</b>, to choose a destination faster. Recent: 8 places. Favourites: until you remove them.</li>
+<li><b>Bug reports</b> the server hasn't taken yet, with their screenshot. Until it takes them.</li>
+<li><b>The key that signs reports</b> (section 6). Until the app's data is deleted.</li>
 <li><b>Downloaded pieces of the map</b>, to load the map faster, also offline. The oldest go when space for them runs out.</li>
 <li><b>The downloaded timetable</b>, to keep departures and routes up to date, also offline. Until a newer one replaces it.</li>
 <li><b>Settings</b>, including the platforms you picked at stops. Until the app's data is deleted.</li>
 </ul>
-<p>No history of your positions is kept. Recent and favourite places and settings can be part of the Android backup in your Google account, if you have it turned on. Walking pace, navigation, the pieces of the map and the downloaded timetable are excluded from it. Uninstalling the app or clearing its data in Android's settings deletes everything from the phone.</p>
+<p>Recent and favourite places and settings can be part of the Android backup in your Google account, if you have it turned on. The rest of the data listed here is excluded from it. Uninstalling the app or clearing its data in Android's settings deletes everything from the phone.</p>
 <p>Location access is optional. Without it the map, search, departures and routes from a place you choose still work. The app doesn't use location in the background except during navigation, which you start yourself and which shows a permanent notification.</p>
 <h2>4. Internet connections</h2>
 <ul>
 <li><b>OpenFreeMap</b> (Hyperknot Software Kft., Hungary), using Cloudflare's network: pieces of the map. It sees the IP address, the map area being viewed, the app's and Android's versions and the processor type.</li>
 <li><b>ZTP w Krakowie</b>: vehicle positions and delays. It sees the IP address and time of the request.</li>
+<li><b>Marszruta's server</b>: departure predictions, and what you choose to send (sections 5 and 6). I run it on a machine rented from netcup GmbH (Germany). It sees the IP address and time of the request. It holds the address only in memory, to limit excessive requests, and doesn't write it to logs. Another project runs on the same machine, and its administrators may have access to it.</li>
 <li><b>GitHub</b> (GitHub, Inc., USA): new timetables. It sees the IP address and time of the request.</li>
 </ul>
-<p>The legal basis is legitimate interest: without these connections the map and live data don't work and the timetable goes out of date (GDPR Art. 6(1)(f)). I don't receive user data from them. OpenFreeMap states that its normal logs hold no IP addresses, and that error logs can hold them for 7 days, up to 30 days during a security incident (<a href="https://openfreemap.org/privacy/">OpenFreeMap's policy</a>).</p>
+<p>The legal basis is legitimate interest: without these connections the map and live data don't work and the timetable goes out of date (GDPR Art. 6(1)(f)). OpenFreeMap, ZTP and GitHub don't pass me data about these connections. OpenFreeMap states that its normal logs hold no IP addresses, and that error logs can hold them for 7 days, up to 30 days during a security incident (<a href="https://openfreemap.org/privacy/">OpenFreeMap's policy</a>).</p>
 <p>GitHub also processes data in the USA. The basis for the transfer is the European Commission's adequacy decision (EU) 2023/1795 (GDPR Art. 45), as GitHub is certified under the EU-U.S. Data Privacy Framework (<a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>).</p>
-<h2>5. Security</h2>
-<p>Connections to OpenFreeMap, ZTP and GitHub are encrypted (HTTPS). Data on the phone is in the app's private storage, which other apps can't read.</p>
-<h2>6. Your rights</h2>
-<p>You have the right to access, correct, delete, restrict and transfer your data, and to object to processing based on legitimate interest. Write to latkaignacy@gmail.com; I will answer within a month. You can also complain to the Polish data protection authority, Prezes Urzędu Ochrony Danych Osobowych (<a href="https://uodo.gov.pl">uodo.gov.pl</a>).</p>
+<h2>5. Ride times, if you turn them on</h2>
+<p>Sending is off by default. You can turn it on in Settings or in a question the app asks once. Then the app sends Marszruta's server the travel times between consecutive stops and the times spent at stops: first those already waiting on the phone, then those of further rides, usually a few hours after each.</p>
+<ul>
+<li><b>What is sent:</b> a stop or two consecutive stops, a time rounded to 5 seconds, the type of day (weekday, Saturday, Sunday or holiday), a half-hour window, tram or bus, and the timetable's version. Settings shows the exact list under "Zobacz, co zostanie wysłane" (see what will be sent).</li>
+<li><b>What is never sent:</b> coordinates, dates, exact times of day, an identifier of you or the phone, the first and last part of a ride, or anything within 500 m of the places you spend time at (section 3).</li>
+<li><b>What for:</b> more accurate departure predictions for everyone.</li>
+<li><b>Legal basis:</b> your consent (GDPR Art. 6(1)(a) and Art. 399 of the Polish Electronic Communications Law).</li>
+<li><b>Age:</b> you must be at least 16 to consent.</li>
+<li><b>Withdrawing consent:</b> at any time, with the same switch in Settings. It deletes what is waiting on the phone at once. The phone goes on recognising rides but sends nothing. What was sent before was sent lawfully.</li>
+<li><b>Who gets them:</b> I do, on the server described in section 4. I pass them to no one.</li>
+<li><b>How long:</b> on the server, measurements from several uploads wait in memory for about a day at most, are mixed, and only then stored, without the IP address, the time they arrived or who sent them. Measurements for one version of the timetable are deleted 30 days after the last ones were added to them.</li>
+</ul>
+<p>Stored measurements can't be tied to a person, so I can't find, show or delete yours on request (GDPR Art. 11).</p>
+<h2>6. Bug reports, if you send one</h2>
+<p>You open a report in Settings. On Android 14 and newer the app also notices a screenshot taken while it is open and offers a report. Nothing is sent or stored until you tap "Wyślij" (Send).</p>
+<ul>
+<li><b>What is sent:</b> your description; a picture of the app's window, which can show your position, route and places you searched for; the app's and timetable's versions, the phone's maker and model, the Android version, screen and font size, theme and the part of the app that was open; the last 200 lines of the app's log, with numbers that look like coordinates blanked.</li>
+<li><b>Key:</b> with the first report the phone makes a key for this installation and signs reports with it. The server checks the key's certificate, to take reports only from this app on a real phone, and stores its public half, the date and the result of the check. The key isn't in the report's text.</li>
+<li><b>What for:</b> fixing bugs; the key and IP address, for protection against abuse.</li>
+<li><b>Legal basis:</b> legitimate interest in an app that works and a server protected from spam (GDPR Art. 6(1)(f)).</li>
+<li><b>Where it goes:</b> through Marszruta's server to a private repository on GitHub (USA, basis for the transfer in section 4). When very many reports arrive within a day, it waits its turn on the server. Only I have access to the repository. I fix bugs with the help of AI tools, so their providers may process a report's content, also outside the European Economic Area.</li>
+<li><b>How long:</b> reports aren't deleted automatically. I keep them while they are useful for fixing bugs, or until you ask me to delete them. The key is deleted from the server after 90 days, and the note that a report was taken after 30 days. The server remembers the IP address a key was registered from for about a day.</li>
+<li><b>Deletion:</b> write to <a href="mailto:latkaignacy@gmail.com">latkaignacy@gmail.com</a> with the number the app showed after sending. If you don't have it, describe the report and say when you sent it. I will delete the report and ask GitHub to delete the picture.</li>
+</ul>
+<h2>7. Security</h2>
+<p>Connections to OpenFreeMap, ZTP, GitHub and Marszruta's server are encrypted (HTTPS). Data on the phone is in the app's private storage, which other apps can't read.</p>
+<h2>8. Your rights</h2>
+<p>You have the right to access, correct, delete, restrict and transfer your data, to withdraw consent, and to object to processing based on legitimate interest. Write to latkaignacy@gmail.com; I will answer within a month. You can also complain to the Polish data protection authority, Prezes Urzędu Ochrony Danych Osobowych (<a href="https://uodo.gov.pl">uodo.gov.pl</a>).</p>
 <p>Giving data is voluntary. I make no automated decisions and build no profiles. I don't sell data.</p>
-<h2>7. Changes</h2>
+<h2>9. Changes</h2>
 <p>A new version will appear at the same address with a new date. The app or its release notes will announce important changes.</p>
 </div>
 </body>
